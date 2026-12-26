@@ -1,4 +1,4 @@
-const V='om-5',F=['./','index.html','backend.js','config.js','starter.js','supabase.js','font.css','icon-192.png','splash.jpg'];
+const V='om-6',F=['./','index.html','backend.js','config.js','starter.js','supabase.js','font.css','icon-192.png','splash.jpg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 /* newest app when online, last saved app when not; hotel data is never stored here */
